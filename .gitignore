@@ -1,0 +1,39 @@
+# *-debug.log
+# *-error.log
+# .env.test
+# /.nyc_output
+# /data/**/*.js
+# /dist
+# /lib
+# /tmp
+# node_modules
+
+
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+src_old/
+
+# Build output
+lib/
+dist/
+*.tsbuildinfo
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
